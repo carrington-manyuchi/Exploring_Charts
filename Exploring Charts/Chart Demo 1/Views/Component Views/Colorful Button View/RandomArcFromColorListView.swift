@@ -45,7 +45,7 @@ struct RandomArcFromColorListView: View {
                 color: color.opacity(opacity),
                 startRadius: minRadius,
                 endRadius: maxRadius,
-                startTrim: startTrim,
+                startTrim: startTrim,   
                 endTrim: endTrim,
                 rotate: rotate
             )
